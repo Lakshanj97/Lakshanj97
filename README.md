@@ -23,7 +23,7 @@
   <a href="https://lakshan-dev-pro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FB923C?style=for-the-badge&logo=vercel&logoColor=09090B" /></a>
   <a href="https://www.linkedin.com/in/lakshan-jayantha-kumara-5158202a6"><img src="https://img.shields.io/badge/LinkedIn-111113?style=for-the-badge&logo=linkedin&logoColor=F472B6" /></a>
   <a href="mailto:lakshanjayantha1997@gmail.com"><img src="https://img.shields.io/badge/Email-111113?style=for-the-badge&logo=gmail&logoColor=64FEDB" /></a>
-  <a href="https://ieeexplore.ieee.org/document/11407552"><img src="https://img.shields.io/badge/IEEE-Research-111113?style=for-the-badge&logo=ieee&logoColor=FB923C" /></a>
+  <a href="https://ieeexplore.ieee.org/document/11407552"><img src="https://img.shields.io/badge/IEEE-Research-111113?style=for-the-badge&labelColor=FB923C" /></a>
   <img src="https://komarev.com/ghpvc/?username=Lakshanj97&label=Profile%20Views&color=f472b6&style=for-the-badge" alt="views" />
 </p>
 
@@ -88,7 +88,7 @@ class Lakshan extends Developer
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lakshanj97&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb&ring_color=f472b6" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lakshanj97&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb&hide_rank=true&hide=issues,contribs&card_width=420" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshanj97&layout=compact&hide_border=true&langs_count=8&bg_color=111113&title_color=fb923c&text_color=a1a1aa" />
 </p>
 
@@ -101,17 +101,17 @@ class Lakshan extends Developer
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Lakshanj97/Eventify---Event-Management-System">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=Eventify---Event-Management-System&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
-  </a>
-  <a href="https://github.com/Lakshanj97/routeguard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=routeguard&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
-  </a>
   <a href="https://github.com/Lakshanj97/e-commerce-app">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=e-commerce-app&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
   </a>
-  <a href="https://github.com/Lakshanj97/EEX5563-Virtual-Memory-Simulator-Web-Application">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=EEX5563-Virtual-Memory-Simulator-Web-Application&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
+  <a href="https://github.com/Lakshanj97/task-manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=task-manager&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
+  </a>
+  <a href="https://github.com/Lakshanj97/OZONE-Construction-Web-Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=OZONE-Construction-Web-Portfolio&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
+  </a>
+  <a href="https://github.com/Lakshanj97/EEX5362_MiniProject">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=EEX5362_MiniProject&hide_border=true&bg_color=111113&title_color=fb923c&text_color=a1a1aa&icon_color=64fedb" />
   </a>
 </p>
 
@@ -122,18 +122,20 @@ class Lakshan extends Developer
 > **AI-Driven Digital Ecosystem for Tea Farmers** – presented at **IEEE ICATC 2025**.
 > A precision-agriculture platform featuring a deep learning model for real-time tea leaf disease identification.
 >
-> [![Read on IEEE Xplore](https://img.shields.io/badge/Read%20on-IEEE%20Xplore-111113?style=flat-square&logo=ieee&logoColor=FB923C)](https://ieeexplore.ieee.org/document/11407552)
+> [![Read on IEEE Xplore](https://img.shields.io/badge/Read%20on-IEEE%20Xplore-FB923C?style=for-the-badge&labelColor=111113)](https://ieeexplore.ieee.org/document/11407552)
 
 ---
 
-## 📈 Contribution Graph
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-brand.svg" alt="Contribution Snake" />
+</p>
+
+## 📈 3D Contribution Graph
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-brand.svg" alt="Contribution Snake" width="80%" />
 </p>
 
 ---

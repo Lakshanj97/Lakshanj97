@@ -2,8 +2,8 @@ name: GitHub-Profile-3D-Contrib
 
 on:
   schedule:
-    - cron: "30 18 * * *"   # දිනපතා ලංකාවේ වෙලාවෙන් පාන්දර 12:00 ට
-  workflow_dispatch:          # Actions tab එකෙන් manually run කරන්න
+    - cron: "30 18 * * *"   # Two automatic runs for one day
+  workflow_dispatch:          # Manually run using Actions Tab
 
 permissions:
   contents: write

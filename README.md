@@ -110,12 +110,9 @@ class Lakshan extends Developer
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
 </p>
 
-<!--
-  Snake animation (optional) — 3D graph එක වෙනුවට snake එක ඕනේ නම් මේ comment එක අයින් කරන්න:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-ocean.svg" alt="snake" />
 </p>
--->
 
 ---
 

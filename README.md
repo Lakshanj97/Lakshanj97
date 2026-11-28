@@ -8,7 +8,7 @@
 
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:f472b6&height=210&section=header&text=Lakshan%20Kumara&fontSize=52&fontColor=fafafa&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Problem%20Solver%20%26%20Builder&descAlignY=56&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:f472b6&height=210&section=header&text=Lakshan%20Kumara&fontSize=52&fontColor=fafafa&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Problem%20Solver%20and%20Builder&descAlignY=56&descSize=18" alt="header" />
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->

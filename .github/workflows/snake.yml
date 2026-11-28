@@ -2,8 +2,8 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   
-  workflow_dispatch:          # Manually Run using Actions Tab
+    - cron: "0 */12 * * *"   # Runs twice a day (every 12 hours)
+  workflow_dispatch:          # Allows manual run from the Actions tab
   push:
     branches:
       - main
@@ -24,7 +24,7 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-            dist/github-snake-ocean.svg?color_snake=#00c6ff&color_dots=#0f2027,#1b3a4b,#2c5364,#3a7ca5,#00c6ff
+            dist/github-snake-ocean.svg?color_snake=#00c6ff&color_dots=#161b22,#0a4d68,#0077b6,#00b4d8,#90e0ef
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v5

@@ -2,8 +2,8 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # දිනකට දෙපාරක් auto update වෙනවා
-  workflow_dispatch:          # Actions tab එකෙන් manually run කරන්න
+    - cron: "0 */12 * * *" 
+  workflow_dispatch:          # Manual run in Action Tab
   push:
     branches:
       - main
@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |

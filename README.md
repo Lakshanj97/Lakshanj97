@@ -79,10 +79,6 @@ class Lakshan extends Developer
   <img src="https://streak-stats.demolab.com?user=Lakshanj97&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshanj97&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
 ---
 
 ## 🚀 Featured Projects

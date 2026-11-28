@@ -87,24 +87,35 @@ class Lakshan extends Developer
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**e-commerce-app**](https://github.com/Lakshanj97/e-commerce-app) | E-commerce web application | Laravel · Blade |
-| [**task-manager**](https://github.com/Lakshanj97/task-manager) | Task management system | Laravel · Blade |
-| [**OZONE Construction Portfolio**](https://github.com/Lakshanj97/OZONE-Construction-Web-Portfolio) | Company portfolio website | JavaScript |
-| [**EEX5362 Mini Project**](https://github.com/Lakshanj97/EEX5362_MiniProject) | University mini project | Python |
+<p align="center">
+  <a href="https://github.com/Lakshanj97/e-commerce-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=e-commerce-app&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/Lakshanj97/task-manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=task-manager&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/Lakshanj97/OZONE-Construction-Web-Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=OZONE-Construction-Web-Portfolio&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/Lakshanj97/EEX5362_MiniProject">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lakshanj97&repo=EEX5362_MiniProject&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
 ---
 
-## 🐍 Contribution Snake
+## 📈 Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake.svg" />
-  </picture>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
 </p>
+
+<!--
+  Snake animation (optional) — 3D graph එක වෙනුවට snake එක ඕනේ නම් මේ comment එක අයින් කරන්න:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-ocean.svg" alt="snake" />
+</p>
+-->
 
 ---
 

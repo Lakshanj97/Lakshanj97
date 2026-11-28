@@ -2,13 +2,13 @@
   Brand palette (matches lakshan-dev-pro.vercel.app)
   Background : #09090b   Card   : #111113   Border : #232326
   Text       : #fafafa   Muted  : #a1a1aa
-  Gradient   : #fb923c (orange) -> #f472b6 (pink)
+  Gradient   : #ea580c (deep orange) -> #fb923c (orange)
   Accent     : #64fedb (mint)   Secondary: #6366f1 (indigo)
 -->
 
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:f472b6&height=210&section=header&text=Lakshan%20Kumara&fontSize=52&fontColor=fafafa&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Problem%20Solver%20and%20Builder&descAlignY=56&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ea580c,100:fb923c&height=210&section=header&text=Lakshan%20Kumara&fontSize=52&fontColor=fafafa&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Problem%20Solver%20and%20Builder&descAlignY=56&descSize=18" alt="header" />
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->
@@ -21,10 +21,10 @@
 <!-- ================= BADGES ================= -->
 <p align="center">
   <a href="https://lakshan-dev-pro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FB923C?style=for-the-badge&logo=vercel&logoColor=09090B" /></a>
-  <a href="https://www.linkedin.com/in/lakshan-jayantha-kumara-5158202a6"><img src="https://img.shields.io/badge/LinkedIn-111113?style=for-the-badge&logo=linkedin&logoColor=F472B6" /></a>
+  <a href="https://www.linkedin.com/in/lakshan-jayantha-kumara-5158202a6"><img src="https://img.shields.io/badge/LinkedIn-111113?style=for-the-badge&logo=linkedin&logoColor=FB923C" /></a>
   <a href="mailto:lakshanjayantha1997@gmail.com"><img src="https://img.shields.io/badge/Email-111113?style=for-the-badge&logo=gmail&logoColor=64FEDB" /></a>
   <a href="https://ieeexplore.ieee.org/document/11407552"><img src="https://img.shields.io/badge/IEEE-Research-111113?style=for-the-badge&labelColor=FB923C" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Lakshanj97&label=Profile%20Views&color=f472b6&style=for-the-badge" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=Lakshanj97&label=Profile%20Views&color=ea580c&style=for-the-badge" alt="views" />
 </p>
 
 ---
@@ -93,7 +93,7 @@ class Lakshan extends Developer
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lakshanj97&hide_border=true&background=111113&stroke=232326&ring=FB923C&fire=F472B6&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FB923C&sideLabels=A1A1AA&dates=71717A" />
+  <img src="https://streak-stats.demolab.com?user=Lakshanj97&hide_border=true&background=111113&stroke=232326&ring=FB923C&fire=64FEDB&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FB923C&sideLabels=A1A1AA&dates=71717A" />
 </p>
 
 ---
@@ -142,5 +142,5 @@ class Lakshan extends Developer
 
 <!-- ================= FOOTER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,100:fb923c&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb923c,100:ea580c&height=120&section=footer" />
 </p>

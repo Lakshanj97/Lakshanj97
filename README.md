@@ -13,8 +13,8 @@
 <!-- ================= BADGES ================= -->
 <p align="center">
   <a href="https://lakshan-dev-pro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/lakshan-jayantha-kumara-5158202a6 "><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:lakshanjayantha1997@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Lakshanj97&label=Profile%20Views&color=00c6ff&style=for-the-badge" alt="views" />
 </p>
 
@@ -109,6 +109,7 @@ class Lakshan extends Developer
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
 </p>
+
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Lakshanj97/Lakshanj97/output/github-snake-ocean.svg" alt="snake" />
